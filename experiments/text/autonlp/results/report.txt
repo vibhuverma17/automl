@@ -1,0 +1,6 @@
+IMDB: 5000 training reviews, 5000 test reviews
+
+Model                                      Test accuracy   ± 95%     Time
+TF-IDF + logistic regression                       88.6%    0.9%       3s
+Auto_NLP, naive Bayes                              83.9%    1.0%     305s
+Auto_NLP, random forest                            83.7%    1.0%     252s

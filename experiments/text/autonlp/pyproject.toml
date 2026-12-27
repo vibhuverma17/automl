@@ -1,0 +1,16 @@
+[project]
+name = "autonlp"
+version = "0.1.0"
+description = "AutoViML Auto_NLP on IMDB sentiment"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "autoviml==0.2.2",
+    "ipython<9",
+    "pandas>=2.2,<3",
+    "numpy<2",
+    "setuptools<81",
+    "lxml>=6.2.1",
+]
+
+[tool.uv]
+package = false

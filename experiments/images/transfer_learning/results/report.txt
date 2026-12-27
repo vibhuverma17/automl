@@ -1,0 +1,6 @@
+Rock Paper Scissors: 2016 training images, 372 test images, 3 seeds
+
+Model                         Validation     Test accuracy  Time per run
+From scratch                      100.0%       80.2 ± 4.0%          389s
+Frozen ImageNet features           99.9%       95.1 ± 4.1%           31s
++ fine-tuning                     100.0%       93.6 ± 3.2%           61s

@@ -1,0 +1,17 @@
+Telco churn: 5634 training customers, 1409 test customers
+
+Model                                          Test AUC     95% interval            Gap to baseline
+Logistic regression (baseline)                    0.852     0.830–0.872                           -
+H2O leader (GBM)                                  0.850     0.829–0.872   -0.002 (-0.008 to +0.005)
+
+Leaderboard, 5-fold AUC on the training set (9 s)
+  GBM_grid_1 1                                0.8471
+  GBM_1                                       0.8454
+  GLM_1                                       0.8435
+  GBM_5                                       0.8420
+  GBM_2                                       0.8371
+  XRT_1                                       0.8350
+  GBM_3                                       0.8344
+  GBM_4                                       0.8325
+  DRF_1                                       0.8271
+  GBM_grid_1 2                                0.8228

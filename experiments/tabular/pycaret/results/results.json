@@ -1,0 +1,117 @@
+{
+  "tuned": {
+    "learning_rate": 1e-07,
+    "scale_pos_weight": 20.5,
+    "min": 0.8211332559585571,
+    "max": 0.8211374282836914,
+    "auc_rounded": 0.5
+  },
+  "brier": {
+    "Logistic regression (baseline)": 0.13387472431084838,
+    "PyCaret best (Gradient Boosting Classifier)": 0.1347995963143868,
+    "PyCaret tuned XGBoost": 0.503781061984548
+  },
+  "train": 5634,
+  "test": 1409,
+  "search_seconds": 12.233978271484375,
+  "cv": "5-fold AUC",
+  "scores": {
+    "Logistic regression (baseline)": {
+      "auc": 0.8515874861143403,
+      "ci": [
+        0.8299889692855021,
+        0.8720685975066927
+      ]
+    },
+    "PyCaret best (Gradient Boosting Classifier)": {
+      "auc": 0.8494497403704565,
+      "ci": [
+        0.8279314449633566,
+        0.8707317978858184
+      ],
+      "gap": -0.002137745743883812,
+      "gap_ci": [
+        -0.009337684837023482,
+        0.005099677900878264
+      ]
+    },
+    "PyCaret tuned XGBoost": {
+      "auc": 0.8394972745356376,
+      "ci": [
+        0.8175889897435766,
+        0.8611928677297083
+      ],
+      "gap": -0.012090211578702714,
+      "gap_ci": [
+        -0.021057053902114355,
+        -0.0031922998296841035
+      ]
+    }
+  },
+  "leaderboard": [
+    {
+      "model": "Gradient Boosting Classifier",
+      "auc": 0.8455
+    },
+    {
+      "model": "Logistic Regression",
+      "auc": 0.844
+    },
+    {
+      "model": "XGBoost, tuned",
+      "auc": 0.8432
+    },
+    {
+      "model": "Ada Boost Classifier",
+      "auc": 0.8418
+    },
+    {
+      "model": "Ridge Classifier",
+      "auc": 0.8353
+    },
+    {
+      "model": "Linear Discriminant Analysis",
+      "auc": 0.8352
+    },
+    {
+      "model": "Light Gradient Boosting Machine",
+      "auc": 0.8352
+    },
+    {
+      "model": "Random Forest Classifier",
+      "auc": 0.8244
+    },
+    {
+      "model": "Extreme Gradient Boosting",
+      "auc": 0.8236
+    },
+    {
+      "model": "Quadratic Discriminant Analysis",
+      "auc": 0.8201
+    },
+    {
+      "model": "Naive Bayes",
+      "auc": 0.8189
+    },
+    {
+      "model": "Extra Trees Classifier",
+      "auc": 0.7979
+    },
+    {
+      "model": "K Neighbors Classifier",
+      "auc": 0.7453
+    },
+    {
+      "model": "SVM - Linear Kernel",
+      "auc": 0.745
+    },
+    {
+      "model": "Decision Tree Classifier",
+      "auc": 0.6532
+    },
+    {
+      "model": "Dummy Classifier",
+      "auc": 0.5
+    }
+  ]
+}

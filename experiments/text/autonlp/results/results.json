@@ -1,0 +1,18 @@
+{
+  "train": 5000,
+  "test": 5000,
+  "models": {
+    "TF-IDF + logistic regression": {
+      "accuracy": 0.8864,
+      "seconds": 2.8
+    },
+    "Auto_NLP, naive Bayes": {
+      "accuracy": 0.8394,
+      "seconds": 304.9
+    },
+    "Auto_NLP, random forest": {
+      "accuracy": 0.8374,
+      "seconds": 251.6
+    }
+  }
+}

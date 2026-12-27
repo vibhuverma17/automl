@@ -1,0 +1,32 @@
+Telco churn: 5634 training customers, 1409 test customers
+
+Model                                          Test AUC     95% interval            Gap to baseline
+Logistic regression (baseline)                    0.852     0.830–0.872                           -
+PyCaret best (Gradient Boosting Classifier)       0.849     0.828–0.871   -0.002 (-0.009 to +0.005)
+PyCaret tuned XGBoost                             0.839     0.818–0.861   -0.012 (-0.021 to -0.003)
+
+Leaderboard, 5-fold AUC on the training set (12 s)
+  Gradient Boosting Classifier                0.8455
+  Logistic Regression                         0.8440
+  XGBoost, tuned                              0.8432
+  Ada Boost Classifier                        0.8418
+  Ridge Classifier                            0.8353
+  Linear Discriminant Analysis                0.8352
+  Light Gradient Boosting Machine             0.8352
+  Random Forest Classifier                    0.8244
+  Extreme Gradient Boosting                   0.8236
+  Quadratic Discriminant Analysis             0.8201
+  Naive Bayes                                 0.8189
+  Extra Trees Classifier                      0.7979
+  K Neighbors Classifier                      0.7453
+  SVM - Linear Kernel                         0.7450
+  Decision Tree Classifier                    0.6532
+  Dummy Classifier                            0.5000
+
+Brier score on the test set (lower is better; always predicting the churn rate scores 0.195)
+  Logistic regression (baseline)              0.134
+  PyCaret best (Gradient Boosting Classifier) 0.135
+  PyCaret tuned XGBoost                       0.504
+
+The tuned XGBoost has learning rate 1e-07 and scale_pos_weight 20.5, so its probabilities
+all lie between 0.821133 and 0.821137. Rounded to four decimals, its AUC is 0.500.
