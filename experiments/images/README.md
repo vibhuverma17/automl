@@ -1,6 +1,6 @@
 # Images
 
-One experiment for [Part IV of the page](../../docs/index.html#part-four). For the search-based tools, see
+One experiment for [Part IV of the page](https://vibhuverma17.github.io/automl/#part-four). For the search-based tools, see
 [tabular](../tabular/) and [text](../text/).
 
 ## [Transfer learning](transfer_learning/)
@@ -12,4 +12,4 @@ One experiment for [Part IV of the page](../../docs/index.html#part-four). For t
 **Our result:** With 2,016 training images, frozen ImageNet features reach 95.1% test accuracy in half a minute. The same
 network from scratch reaches 80.2% in over six minutes. Fine-tuning afterwards does not help here (93.6%).
 
-[Code and full results](transfer_learning/) · [Explained on the page](../../docs/index.html#p-transfer)
+[Code and full results](transfer_learning/) · [Explained on the page](https://vibhuverma17.github.io/automl/#p-transfer)

@@ -1,8 +1,7 @@
 # The page
 
-[`index.html`](index.html) is the whole page. It is self-contained apart from the images in [`figures/`](figures/) and
-[`gifs/`](gifs/), so it opens in any browser straight from this folder. To publish it as a site, serve this folder with
-GitHub Pages.
+[`index.html`](index.html) is the whole page, published at **https://vibhuverma17.github.io/automl/**. GitHub Pages serves this folder, so
+pushing a change to `main` updates the site. Its images are in [`figures/`](figures/) and [`gifs/`](gifs/).
 
 The figures are copies of the ones in each experiment's `results/figures/`. To redraw the GIF, run this from the
 repo root:
@@ -13,26 +12,26 @@ uv run --with pillow python docs/gifs/make_gifs.py
 
 ## Every section
 
-### [Part I · How AutoML works](index.html#part-one)
+### [Part I · How AutoML works](https://vibhuverma17.github.io/automl/#part-one)
 
-- **1** · [What gets automated](index.html#p-loop)
-- **2** · [Start with a baseline](index.html#p-baseline)
-- **3** · [Why the top of a leaderboard is optimistic](index.html#p-board)
+- **1** · [What gets automated](https://vibhuverma17.github.io/automl/#p-loop)
+- **2** · [Start with a baseline](https://vibhuverma17.github.io/automl/#p-baseline)
+- **3** · [Why the top of a leaderboard is optimistic](https://vibhuverma17.github.io/automl/#p-board)
 
-### [Part II · Tables](index.html#part-two)
+### [Part II · Tables](https://vibhuverma17.github.io/automl/#part-two)
 
-- **4** · [H2O AutoML](index.html#p-h2o)
-- **5** · [PyCaret](index.html#p-pycaret)
-- **6** · [You get what you optimize](index.html#p-metric)
+- **4** · [H2O AutoML](https://vibhuverma17.github.io/automl/#p-h2o)
+- **5** · [PyCaret](https://vibhuverma17.github.io/automl/#p-pycaret)
+- **6** · [You get what you optimize](https://vibhuverma17.github.io/automl/#p-metric)
 
-### [Part III · Text](index.html#part-three)
+### [Part III · Text](https://vibhuverma17.github.io/automl/#part-three)
 
-- **7** · [The classic text pipeline](index.html#p-nlp)
-- **8** · [Auto_NLP](index.html#p-autonlp)
+- **7** · [The classic text pipeline](https://vibhuverma17.github.io/automl/#p-nlp)
+- **8** · [Auto_NLP](https://vibhuverma17.github.io/automl/#p-autonlp)
 
-### [Part IV · Images](index.html#part-four)
+### [Part IV · Images](https://vibhuverma17.github.io/automl/#part-four)
 
-- **9** · [Transfer learning](index.html#p-transfer)
-- **10** · [Fine-tuning](index.html#p-finetune)
+- **9** · [Transfer learning](https://vibhuverma17.github.io/automl/#p-transfer)
+- **10** · [Fine-tuning](https://vibhuverma17.github.io/automl/#p-finetune)
 
-### [Checklist · When to use AutoML](index.html#part-when)
+### [Checklist · When to use AutoML](https://vibhuverma17.github.io/automl/#part-when)

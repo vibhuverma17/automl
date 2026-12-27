@@ -3,7 +3,7 @@
 AutoML on tables, text and images: one illustrated page that explains what these tools do, and a small experiment for
 each, all run on a Mac and all compared with a simple baseline.
 
-**Read the page: [`docs/index.html`](docs/index.html)** (download the repo and open it in a browser)
+**Read the page: [AutoML in Practice: Tables, Text and Images](https://vibhuverma17.github.io/automl/)**
 
 ![An AutoML search: prepare, pick a model, cross-validate, rank, then test once](docs/gifs/automl_search.gif)
 
@@ -14,10 +14,10 @@ transfer learning: starting from a pre-trained network beat training from scratc
 
 | Part | What it covers | Code |
 |---|---|---|
-| [I. How AutoML works](docs/index.html#part-one) | The search loop, baselines, why leaderboards flatter | page only |
-| [II. Tables](docs/index.html#part-two) | H2O and PyCaret on customer churn, AUC against calibration | [2 experiments](experiments/tabular/) |
-| [III. Text](docs/index.html#part-three) | The classic text pipeline, Auto_NLP on film reviews | [1 experiment](experiments/text/) |
-| [IV. Images](docs/index.html#part-four) | Transfer learning and fine-tuning with MobileNetV2 | [1 experiment](experiments/images/) |
+| [I. How AutoML works](https://vibhuverma17.github.io/automl/#part-one) | The search loop, baselines, why leaderboards flatter | page only |
+| [II. Tables](https://vibhuverma17.github.io/automl/#part-two) | H2O and PyCaret on customer churn, AUC against calibration | [2 experiments](experiments/tabular/) |
+| [III. Text](https://vibhuverma17.github.io/automl/#part-three) | The classic text pipeline, Auto_NLP on film reviews | [1 experiment](experiments/text/) |
+| [IV. Images](https://vibhuverma17.github.io/automl/#part-four) | Transfer learning and fine-tuning with MobileNetV2 | [1 experiment](experiments/images/) |
 
 [`docs/`](docs/) lists every section.
 

@@ -1,6 +1,6 @@
 # Text
 
-One experiment for [Part III of the page](../../docs/index.html#part-three). For tables, see [tabular](../tabular/); for photos,
+One experiment for [Part III of the page](https://vibhuverma17.github.io/automl/#part-three). For tables, see [tabular](../tabular/); for photos,
 [images](../images/).
 
 ## [Auto_NLP](autonlp/)
@@ -12,4 +12,4 @@ One experiment for [Part III of the page](../../docs/index.html#part-three). For
 **Our result:** On 5,000 IMDB reviews, about five minutes of search gives 83.9% accuracy. TF-IDF with logistic regression
 gives 88.6% in three seconds.
 
-[Code and full results](autonlp/) · [Explained on the page](../../docs/index.html#p-autonlp)
+[Code and full results](autonlp/) · [Explained on the page](https://vibhuverma17.github.io/automl/#p-autonlp)

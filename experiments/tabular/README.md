@@ -1,6 +1,6 @@
 # Tables
 
-Two AutoML tools on the same problem and the same split, for [Part II of the page](../../docs/index.html#part-two). For other
+Two AutoML tools on the same problem and the same split, for [Part II of the page](https://vibhuverma17.github.io/automl/#part-two). For other
 kinds of data, see [text](../text/) and [images](../images/).
 
 The data is Telco customer churn: 7,043 customers, 19 columns, 26.5% of whom left.
@@ -15,7 +15,7 @@ for production.
 **Our result:** The winner, a gradient boosting model, scores 0.850 test AUC. Logistic regression with default settings
 scores 0.852.
 
-[Code and full results](h2o/) · [Explained on the page](../../docs/index.html#p-h2o)
+[Code and full results](h2o/) · [Explained on the page](https://vibhuverma17.github.io/automl/#p-h2o)
 
 ## [PyCaret](pycaret/)
 
@@ -26,4 +26,4 @@ scores 0.852.
 **Our result:** The best of 15 candidates scores 0.849, again level with logistic regression. Tuning XGBoost for AUC gave
 a model that ranks customers well (0.839) but gives all of them the same churn probability, 0.8211.
 
-[Code and full results](pycaret/) · [Explained on the page](../../docs/index.html#p-pycaret)
+[Code and full results](pycaret/) · [Explained on the page](https://vibhuverma17.github.io/automl/#p-pycaret)
